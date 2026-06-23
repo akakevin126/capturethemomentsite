@@ -17,12 +17,12 @@ const sans = Schibsted_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Capture The Moment — Wedding & Portrait Photography, Cinematic Video | Rio Grande Valley',
+  title: 'Capture The Moment — Wedding & Portrait Photography, Cinematic Video | Stratford, CT',
   description:
-    'Sammy Cruz — wedding and portrait photography and cinematic video in the Rio Grande Valley and Brownsville, TX. Editorial, warm, and timeless.',
+    'Sammy Cruz — wedding and portrait photography and cinematic video based in Stratford, Connecticut. Editorial, warm, and timeless.',
   openGraph: {
     title: 'Capture The Moment',
-    description: 'Wedding & portrait photography, cinematic video — Rio Grande Valley.',
+    description: 'Wedding & portrait photography, cinematic video — Stratford, Connecticut.',
     type: 'website',
   },
   metadataBase: new URL('https://capturethemoment.com'),

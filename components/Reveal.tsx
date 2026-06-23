@@ -2,11 +2,6 @@
 
 import { useRef, useEffect } from 'react'
 import { gsap } from 'gsap'
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
-
-if (typeof window !== 'undefined') {
-  gsap.registerPlugin(ScrollTrigger)
-}
 
 type Props = {
   children: React.ReactNode
@@ -34,23 +29,45 @@ export default function Reveal({
       return
     }
 
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        el,
-        { opacity: 0, y, filter: 'blur(12px)' },
-        {
-          opacity: 1,
-          y: 0,
-          filter: 'blur(0px)',
-          duration: 1.1,
-          ease: 'power3.out',
-          delay,
-          scrollTrigger: { trigger: el, start: 'top 85%', once: true },
-        }
-      )
-    }, el)
+    // Start from the inline hidden state (set via JSX style for SSR/no-FOUC)
+    gsap.set(el, { opacity: 0, y, filter: 'blur(12px)' })
 
-    return () => ctx.revert()
+    const animateIn = () => {
+      gsap.to(el, {
+        opacity: 1,
+        y: 0,
+        filter: 'blur(0px)',
+        duration: 1.1,
+        ease: 'power3.out',
+        delay,
+      })
+    }
+
+    // IntersectionObserver — far more reliable than ScrollTrigger + Lenis here.
+    const obs = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            animateIn()
+            obs.disconnect()
+            break
+          }
+        }
+      },
+      { rootMargin: '0px 0px -8% 0px', threshold: 0.05 }
+    )
+
+    obs.observe(el)
+
+    // Safety: if the element is already inside the viewport on mount
+    // (e.g. user navigates to anchor mid-page), force the reveal.
+    const rect = el.getBoundingClientRect()
+    if (rect.top < window.innerHeight * 0.92 && rect.bottom > 0) {
+      animateIn()
+      obs.disconnect()
+    }
+
+    return () => obs.disconnect()
   }, [delay, y])
 
   return (

@@ -14,8 +14,8 @@ export default function Footer() {
             className="h-9 w-auto"
           />
           <p className="mt-6 max-w-[360px] text-sm leading-relaxed text-fg/60">
-            Wedding and portrait photography, cinematic video — by Sammy Cruz, made in
-            the Rio Grande Valley.
+            Wedding and portrait photography, cinematic video — by Sammy Cruz, based in
+            Stratford, Connecticut.
           </p>
         </div>
 
@@ -24,7 +24,7 @@ export default function Footer() {
           <ul className="space-y-2 text-sm text-fg/80">
             <li>
               <a className="accent-underline" href="tel:+14752368788">
-                (475) 236-8788
+                +1 (475) 236-8788
               </a>
             </li>
             <li>
@@ -32,7 +32,7 @@ export default function Footer() {
                 photographer.sammy37@gmail.com
               </a>
             </li>
-            <li className="text-fg/55">Brownsville, TX · RGV</li>
+            <li className="text-fg/55">Stratford, CT · Fairfield County</li>
           </ul>
         </div>
 

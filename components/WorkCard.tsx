@@ -25,7 +25,7 @@ export default function WorkCard({
     <button
       type="button"
       onClick={onClick}
-      className={`work-card group relative block overflow-hidden bg-bg text-left ${className}`}
+      className={`work-card group relative block w-full overflow-hidden bg-bg text-left ${className}`}
       aria-label={`Open ${alt}`}
     >
       <Image

@@ -83,9 +83,9 @@ export default function FeaturedWork() {
           </p>
         </Reveal>
 
-        {/* Asymmetric grid */}
+        {/* Asymmetric grid — rendered directly, no Reveal wrapper (matches Weddings) */}
         <div className="mt-14 grid grid-cols-12 gap-4 md:gap-6">
-          <Reveal className="col-span-12 md:col-span-7" delay={0.05}>
+          <div className="col-span-12 md:col-span-7">
             <WorkCard
               src={portraits[0].src}
               alt={portraits[0].alt}
@@ -94,29 +94,25 @@ export default function FeaturedWork() {
               sizes="(min-width: 768px) 58vw, 100vw"
               onClick={() => openLightbox(portraits, 0)}
             />
-          </Reveal>
+          </div>
           <div className="col-span-12 grid grid-cols-2 gap-4 md:col-span-5 md:gap-6">
-            <Reveal delay={0.1}>
-              <WorkCard
-                src={portraits[1].src}
-                alt={portraits[1].alt}
-                caption="Editorial"
-                className="aspect-[3/4]"
-                sizes="(min-width: 768px) 29vw, 50vw"
-                onClick={() => openLightbox(portraits, 1)}
-              />
-            </Reveal>
-            <Reveal delay={0.15}>
-              <WorkCard
-                src={portraits[2].src}
-                alt={portraits[2].alt}
-                caption="Key light"
-                className="aspect-[3/4]"
-                sizes="(min-width: 768px) 29vw, 50vw"
-                onClick={() => openLightbox(portraits, 2)}
-              />
-            </Reveal>
-            <Reveal className="col-span-2" delay={0.2}>
+            <WorkCard
+              src={portraits[1].src}
+              alt={portraits[1].alt}
+              caption="Editorial"
+              className="aspect-[3/4]"
+              sizes="(min-width: 768px) 29vw, 50vw"
+              onClick={() => openLightbox(portraits, 1)}
+            />
+            <WorkCard
+              src={portraits[2].src}
+              alt={portraits[2].alt}
+              caption="Key light"
+              className="aspect-[3/4]"
+              sizes="(min-width: 768px) 29vw, 50vw"
+              onClick={() => openLightbox(portraits, 2)}
+            />
+            <div className="col-span-2">
               <WorkCard
                 src={portraits[3].src}
                 alt={portraits[3].alt}
@@ -125,7 +121,7 @@ export default function FeaturedWork() {
                 sizes="(min-width: 768px) 58vw, 100vw"
                 onClick={() => openLightbox(portraits, 3)}
               />
-            </Reveal>
+            </div>
           </div>
         </div>
       </div>
@@ -140,13 +136,14 @@ export default function FeaturedWork() {
         </Reveal>
         <Reveal delay={0.2}>
           <p className="mt-6 max-w-[520px] text-base leading-relaxed text-fg/65">
-            Editorial, commercial, and personal projects from the Valley — a feeling
-            of place, character, and warmth.
+            Editorial, commercial, and personal projects from the Connecticut shoreline
+            — a feeling of place, character, and warmth.
           </p>
         </Reveal>
 
+        {/* Grid — rendered directly, no Reveal wrapper (matches Weddings) */}
         <div className="mt-14 grid grid-cols-12 gap-4 md:gap-6">
-          <Reveal className="col-span-6 md:col-span-3" delay={0.05}>
+          <div className="col-span-6 md:col-span-3">
             <WorkCard
               src={lifestyle[0].src}
               alt={lifestyle[0].alt}
@@ -155,8 +152,8 @@ export default function FeaturedWork() {
               sizes="(min-width: 768px) 25vw, 50vw"
               onClick={() => openLightbox(lifestyle, 0)}
             />
-          </Reveal>
-          <Reveal className="col-span-6 md:col-span-6" delay={0.1}>
+          </div>
+          <div className="col-span-6 md:col-span-6">
             <WorkCard
               src={lifestyle[1].src}
               alt={lifestyle[1].alt}
@@ -165,8 +162,8 @@ export default function FeaturedWork() {
               sizes="(min-width: 768px) 50vw, 50vw"
               onClick={() => openLightbox(lifestyle, 1)}
             />
-          </Reveal>
-          <Reveal className="col-span-6 md:col-span-3" delay={0.15}>
+          </div>
+          <div className="col-span-6 md:col-span-3">
             <WorkCard
               src={lifestyle[2].src}
               alt={lifestyle[2].alt}
@@ -175,8 +172,8 @@ export default function FeaturedWork() {
               sizes="(min-width: 768px) 25vw, 50vw"
               onClick={() => openLightbox(lifestyle, 2)}
             />
-          </Reveal>
-          <Reveal className="col-span-12" delay={0.2}>
+          </div>
+          <div className="col-span-12">
             <WorkCard
               src={lifestyle[3].src}
               alt={lifestyle[3].alt}
@@ -185,7 +182,7 @@ export default function FeaturedWork() {
               sizes="100vw"
               onClick={() => openLightbox(lifestyle, 3)}
             />
-          </Reveal>
+          </div>
         </div>
       </div>
 

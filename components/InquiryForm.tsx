@@ -70,14 +70,14 @@ export default function InquiryForm() {
   if (status === 'success') {
     return (
       <div className="rounded-2xl border border-accent/40 bg-bg/40 p-10 text-center md:p-16">
-        <p className="eyebrow text-accent">Thanks — got it</p>
+        <p className="eyebrow text-accent">Thanks</p>
         <h3 className="display mt-4 text-[clamp(2rem,4.5vw,3.5rem)] text-fg">
-          Your inquiry is on its way to Sammy.
+          We'll be in touch.
         </h3>
         <p className="mt-6 text-base text-fg/70">
-          Expect a reply within 1–2 business days. For urgent dates, text{' '}
+          Sammy will get back to you within 1–2 business days. For urgent dates, text{' '}
           <a className="accent-underline text-fg" href="tel:+14752368788">
-            (475) 236-8788
+            +1 (475) 236-8788
           </a>{' '}
           directly.
         </p>
@@ -215,7 +215,7 @@ export default function InquiryForm() {
         <p className="text-[11px] uppercase tracking-[0.22em] text-fg/45">
           Or text:{' '}
           <a className="accent-underline text-fg/85" href="tel:+14752368788">
-            (475) 236-8788
+            +1 (475) 236-8788
           </a>
         </p>
       </div>

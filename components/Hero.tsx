@@ -34,32 +34,36 @@ export default function Hero() {
             loop
             muted
             playsInline
-            poster="/img/wedding-kiss.jpg"
+            poster="/img/sammy-in-action.jpg"
           >
             <source src="/video/reel.mp4" type="video/mp4" />
           </video>
         ) : (
           <div className="kenburns absolute inset-0">
             <Image
-              src="/img/wedding-kiss.jpg"
+              src="/img/sammy-in-action.jpg"
               alt=""
               fill
               priority
               sizes="100vw"
               className="object-cover"
+              style={{ objectPosition: '50% 35%' }}
               quality={85}
             />
           </div>
         )}
-        {/* Tonal grade + vignette */}
+        {/* Legibility scrim — sits BETWEEN media and content */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+        {/* Vignette + bottom blend into next section */}
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0)_30%,rgba(0,0,0,0.55)_100%)]" />
-        <div className="absolute inset-0 bg-gradient-to-b from-bg/40 via-transparent to-bg" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-bg" />
       </div>
 
       {/* Content */}
       <div className="relative z-10 mx-auto flex h-full max-w-[1400px] flex-col justify-end px-5 pb-24 pt-32 md:px-10 md:pb-32">
         <div className="max-w-[920px]">
-          <p className="eyebrow mb-6 text-fg/70">Capture The Moment · Est. RGV</p>
+          <p className="eyebrow mb-6 text-fg/70">Capture The Moment · Stratford, CT</p>
           <HeadlineReveal
             lines={['Capture', 'The Moment.']}
             className="display text-[clamp(3.5rem,11vw,10.5rem)]"
@@ -67,7 +71,7 @@ export default function Hero() {
           <p className="mt-8 max-w-[520px] text-base leading-relaxed text-fg/80 md:text-lg">
             Wedding & portrait photography, cinematic video.
             <br />
-            Made in the Rio Grande Valley — for stories that last.
+            Based in Stratford, Connecticut — for stories that last.
           </p>
           <div className="mt-10 flex items-center gap-8">
             <MagneticCTA

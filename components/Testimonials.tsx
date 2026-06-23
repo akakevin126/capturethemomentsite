@@ -9,19 +9,19 @@ const quotes = [
     quote:
       'Sammy made our wedding feel like a film. Every photo we got back made us cry a little.',
     name: 'Future client',
-    role: 'Wedding · Brownsville',
+    role: 'Wedding · Stratford',
   },
   {
     quote:
       'He sees moments other photographers miss. The candid shots are the ones we framed.',
     name: 'Future client',
-    role: 'Family · McAllen',
+    role: 'Family · Fairfield',
   },
   {
     quote:
       "Easiest creative I've ever worked with on set. And the footage is unreal.",
     name: 'Future client',
-    role: 'Brand · Harlingen',
+    role: 'Brand · New Haven',
   },
 ]
 

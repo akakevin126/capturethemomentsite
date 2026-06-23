@@ -29,7 +29,7 @@ export default function Inquiry() {
                   <dt className="w-16 text-fg/45">Call</dt>
                   <dd>
                     <a className="accent-underline" href="tel:+14752368788">
-                      (475) 236-8788
+                      +1 (475) 236-8788
                     </a>
                   </dd>
                 </div>
@@ -43,7 +43,7 @@ export default function Inquiry() {
                 </div>
                 <div className="flex gap-6">
                   <dt className="w-16 text-fg/45">Studio</dt>
-                  <dd>Rio Grande Valley · Brownsville, TX</dd>
+                  <dd>Stratford, CT · Fairfield County</dd>
                 </div>
               </dl>
             </Reveal>
